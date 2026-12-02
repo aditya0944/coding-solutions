@@ -65,14 +65,34 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:07:01.335Z  
+**Submitted:** 2026-12-02T15:09:56.963Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-    
+    int t;
+    cin>>t;
+    while(t--){
+        int n;
+        string s;
+        cin>>n>>s;
+        int ans=0;
+        int count=1;
+        for(int i=1;i<n;i++){
+            if(s[i]==s[i-1]){
+                count++;
+            }
+            else{
+                ans+=count/3;
+                count=1;
+            }
+            
+        }
+        ans+=count/3;
+        cout<<ans<<"\n";
+    }
 
 }
 
