@@ -1,0 +1,24 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+    while (t--){
+        int n, x, y;
+    cin >> n >> x >> y;
+    vector<long long> a(n + 1), b(n + 1);
+    for (int i = 1; i <= n; i++) cin >> a[i];
+    for (int i = 1; i <= n; i++) cin >> b[i];
+
+    if (b[x] > b[y]) swap(x, y);
+
+    long long ans = (x == y) ? 0 : a[x] * a[y];
+    for (int i = 1; i <= n; i++) {
+        if (b[i] > b[x] && b[i] < b[y]) {
+            ans += (a[x] + a[y]) * a[i];
+        }
+    }
+    cout << ans << "\n";
+    }
+}
