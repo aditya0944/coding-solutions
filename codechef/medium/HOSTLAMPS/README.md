@@ -63,23 +63,32 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:03:40.084Z  
+**Submitted:** 2026-12-02T15:04:58.074Z  
 
 ```c_cpp
-#include <bits/stdc++.h>
+#include <iostream>
+#include <cmath>
+
 using namespace std;
+
+void solve() {
+    long long n;
+    cin >> n;
+    long long m = sqrt(n);
+    if (m % 2 == 1) {
+        cout << m * (m - 1) / 2 + (n - m * m + 1) << "\n";
+    } else {
+        cout << m * (m + 1) / 2 << "\n";
+    }
+}
 
 int main() {
     int t;
-    cin>>t;
-    while(t--){
-        long long n;
-        cin>>n;
-        long long sq =sqrt(n);
-        cout<<n-sq+1<<"\n";
-        
+    cin >> t;
+    while (t--) {
+        solve();
     }
-
+    return 0;
 }
 
 ```
