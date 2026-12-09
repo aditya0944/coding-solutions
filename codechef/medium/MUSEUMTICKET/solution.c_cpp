@@ -17,7 +17,7 @@ int main() {
             minp=(minp,arr[i]);
             cost+=minp;
         }
-        cout<<cost<<\n;
+        cout<<cost<<"\n";
     }
 
 }
