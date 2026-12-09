@@ -64,7 +64,7 @@ So the customers leave in the order $2, 4, 1, 3$.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:55:58.602Z  
+**Submitted:** 2026-12-09T14:56:23.967Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -75,7 +75,7 @@ int main() {
     cin>>t;
     while(t--){
     int n;
-    if(!(cin>>n)) return;
+    cin>>n;
     vector<pair<long long, int>>a(n);
     for(int i=0;i<n;i++){
         cin>>a[i].first;
