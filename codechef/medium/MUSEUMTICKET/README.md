@@ -54,7 +54,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:41:54.514Z  
+**Submitted:** 2026-12-09T14:42:35.440Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -73,7 +73,7 @@ int main() {
         int cost=0;
         int minp=arr[0];
         for(int i=0;i<n;i++){
-            minp=(minp,arr[i]);
+            minp=min(minp,arr[i]);
             cost+=minp;
         }
         cout<<cost<<"\n";
