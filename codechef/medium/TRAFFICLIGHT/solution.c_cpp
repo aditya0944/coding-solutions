@@ -1,0 +1,13 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int g,r,t;
+    if(cin>>g>>r>>t){
+        if(t%(g+r)<g){
+            cout<<"GREEN\n";
+        }
+        else cout<<"RED\n";
+    }
+
+}
