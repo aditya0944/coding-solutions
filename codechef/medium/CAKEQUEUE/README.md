@@ -64,7 +64,7 @@ So the customers leave in the order $2, 4, 1, 3$.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:55:11.189Z  
+**Submitted:** 2026-12-09T14:55:58.602Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -79,7 +79,7 @@ int main() {
     vector<pair<long long, int>>a(n);
     for(int i=0;i<n;i++){
         cin>>a[i].first;
-        customers[i].second=i+1;
+        a[i].second=i+1;
     }
     std::sort(a.begin(), a.end());
     for(int i=0;i<n;i++){
