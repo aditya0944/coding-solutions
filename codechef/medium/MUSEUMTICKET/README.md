@@ -54,7 +54,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:41:40.057Z  
+**Submitted:** 2026-12-09T14:41:54.514Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -76,7 +76,7 @@ int main() {
             minp=(minp,arr[i]);
             cost+=minp;
         }
-        cout<<cost<<\n;
+        cout<<cost<<"\n";
     }
 
 }
